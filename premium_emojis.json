@@ -1,0 +1,8 @@
+{
+  "welcome": {"id": "", "fallback": "✨"},
+  "owner": {"id": "", "fallback": "👑"},
+  "football": {"id": "", "fallback": "⚽"},
+  "money": {"id": "", "fallback": "💎"},
+  "deal": {"id": "", "fallback": "🤝"},
+  "cancel": {"id": "", "fallback": "🚨"}
+}
